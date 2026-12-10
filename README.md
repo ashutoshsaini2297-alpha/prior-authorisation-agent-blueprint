@@ -1,23 +1,18 @@
-# Prior Authorisation Agent Blueprint
+# Prior Authorisation Workflow Blueprint
 
-**Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School | Day 3
-**Author:** Ashutosh Saini
+**Course:** Prompt Engineering, AI & ML for Healthcare Managers | MBA Healthcare Management  
+**Purpose:** Demonstrate an administrative completeness gate before a human reviews a prior-authorisation submission.
 
-## Objective
-Workflow blueprint for AI-assisted cashless prior authorisation.
+## Run
+```bash
+python -m unittest -v
+python demo.py
+```
 
-## Project status
-Starter repository prepared for the course portfolio. Complete the experiment, add genuine evidence and update this README before presenting it as finished.
+The prototype checks whether a synthetic case contains five required fields: patient reference, payer, procedure, clinical documentation and estimate. Incomplete cases are routed for follow-up; complete cases are marked ready for human review.
 
-## Suggested contents
-- `README.md` — project overview and reproducibility notes.
-- `prompts/` or `src/` — prompts or implementation.
-- `data/` — synthetic or public data only.
-- `results/` — actual outputs and evaluation evidence.
-- `limitations.md` — known limitations and safety considerations.
+## Critical boundaries
+“Ready for human review” does not mean medically necessary, payer-approved, eligible, submitted or authorised. The prototype does not interpret clinical records, determine coverage, access payer systems or make clinical decisions.
 
-## Safety and integrity
-Use fictional or public data only. Do not upload patient identifiers, API keys or confidential hospital documents. Clearly distinguish prototype behaviour from validated results.
-
-## AI use
-Disclose the AI tools used and independently verify important outputs. Write the personal reflection after completing the work.
+## Academic extension
+Add a configurable payer/document checklist, field-level validation, audit trail, missing-document reason codes, turnaround-time measures and test cases for malformed or contradictory data. Use fictional records only.
